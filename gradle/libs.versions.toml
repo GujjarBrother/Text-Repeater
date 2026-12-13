@@ -1,19 +1,21 @@
 [versions]
-agp = "9.3.2"
-coreKtx = "1.19.0"
+agp = "9.5.3"
+coreKtx = "1.19.1"
 junit = "4.13.2"
 junitVersion = "1.3.0"
 espressoCore = "3.7.0"
-lifecycleRuntimeKtx = "2.11.0"
+lifecycleRuntimeKtx = "2.11.1"
 activityCompose = "1.13.0"
-kotlin = "2.4.10"
-composeBom = "2026.08.00"
+kotlin = "2.4.21"
+composeBom = "2026.11.01"
 sdpssp = "1.0.7"
 koin = "4.2.2"
-navVersion = "2.10.0"
-uiUnit = "1.12.0"
-roomVersion = "2.8.4"
-kspVersion = "2.3.10"
+navVersion = "2.10.2"
+uiUnit = "1.13.0"
+roomVersion = "2.8.5"
+kspVersion = "2.3.12"
+gsonVersion = "2.15.0"
+parcelize-version = "2.4.21"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -36,9 +38,11 @@ nav-compose = { group = "androidx.navigation", name = "navigation-compose", vers
 androidx-compose-ui-unit = { group = "androidx.compose.ui", name = "ui-unit", version.ref = "uiUnit" }
 room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "roomVersion" }
 room-ksp = { group = "androidx.room", name = "room-compiler", version.ref = "roomVersion" }
+gson-dep = { group = "com.google.code.gson", name = "gson", version.ref = "gsonVersion" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 kotlin-devtools-ksp = { id = "com.google.devtools.ksp", version.ref = "kspVersion" }
+kotlin-parcelize-dep = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "parcelize-version" }

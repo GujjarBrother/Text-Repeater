@@ -12,7 +12,7 @@ sealed class AppRoutes {
     data object HomeRoute : AppRoutes()
 
     @Serializable
-    data object TextRepeaterRoute : AppRoutes()
+    data class TextRepeaterRoute(val quickRepliesData: String? = null) : AppRoutes()
 
     @Serializable
     data object QuickRepliesRoute : AppRoutes()

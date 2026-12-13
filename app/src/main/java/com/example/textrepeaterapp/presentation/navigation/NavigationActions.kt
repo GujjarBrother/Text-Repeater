@@ -5,11 +5,11 @@ import androidx.navigation.NavHostController
 class NavigationActions(
     private val navHostController: NavHostController
 ) {
-    val goBack: () -> Unit = {
+    val goBack = {
         navHostController.popBackStack()
     }
 
-    val navigateToHomeScreen: () -> Unit = {
+    val navigateToHomeScreen = {
         navHostController.navigate(route = AppRoutes.HomeRoute) {
             popUpTo(AppRoutes.SplashRoute) {
                 inclusive = true
@@ -17,11 +17,11 @@ class NavigationActions(
         }
     }
 
-    val navigateToTextRepeaterScreen: () -> Unit = {
-        navHostController.navigate(route = AppRoutes.TextRepeaterRoute)
+    val navigateToTextRepeaterScreen: (String?) -> Unit = {
+        navHostController.navigate(route = AppRoutes.TextRepeaterRoute(it))
     }
 
-    val navigateToQuickRepliesScreen: () -> Unit = {
+    val navigateToQuickRepliesScreen = {
         navHostController.navigate(route = AppRoutes.QuickRepliesRoute)
     }
 }

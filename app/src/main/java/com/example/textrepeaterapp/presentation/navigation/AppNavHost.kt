@@ -4,10 +4,14 @@ import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.toRoute
+import com.example.textrepeaterapp.domain.models.History
 import com.example.textrepeaterapp.presentation.home.HomeScreen
 import com.example.textrepeaterapp.presentation.quickReplies.QuickRepliesScreen
 import com.example.textrepeaterapp.presentation.splash.SplashScreen
 import com.example.textrepeaterapp.presentation.textRepeater.TextRepeaterScreen
+import com.google.gson.Gson
+import com.google.gson.reflect.TypeToken
 
 @Composable
 fun AppNavHost(
@@ -22,10 +26,7 @@ fun AppNavHost(
         composable<AppRoutes.SplashRoute> {
             SplashScreen(
                 navigateToNext = {
-                    navigateAhead(
-                        targetAppRoute = AppRoutes.HomeRoute,
-                        navigationActions = navigationActions
-                    )
+                    navigationActions.navigateToHomeScreen.invoke()
                 }
             )
         }
@@ -33,22 +34,23 @@ fun AppNavHost(
         composable<AppRoutes.HomeRoute> {
             HomeScreen(
                 textRepeaterCallback = {
-                    navigateAhead(
-                        targetAppRoute = AppRoutes.TextRepeaterRoute,
-                        navigationActions = navigationActions
-                    )
+                    navigationActions.navigateToTextRepeaterScreen.invoke(it)
                 },
                 quickRepliesCallback = {
-                    navigateAhead(
-                        targetAppRoute = AppRoutes.QuickRepliesRoute,
-                        navigationActions = navigationActions
-                    )
+                    navigationActions.navigateToQuickRepliesScreen.invoke()
                 }
             )
         }
 
         composable<AppRoutes.TextRepeaterRoute> {
+            val currentRoute = it.toRoute<AppRoutes.TextRepeaterRoute>()
+            val data: Pair<History, Int>? = currentRoute.quickRepliesData?.let { jsonData ->
+                val type = object : TypeToken<Pair<History, Int>>() {}.type
+                Gson().fromJson(jsonData, type)
+            }
             TextRepeaterScreen(
+                history = data?.first,
+                tabName = data?.second,
                 onBackClickCallBack = {
                     navigationActions.goBack.invoke()
                 }
@@ -56,19 +58,15 @@ fun AppNavHost(
         }
 
         composable<AppRoutes.QuickRepliesRoute> {
-            QuickRepliesScreen()
+            QuickRepliesScreen(
+                onBackClickCallBack = {
+                    navigationActions.goBack.invoke()
+                },
+                onItemClickCallback = { history, tabName ->
+                    val quickRepliesData = Gson().toJson(Pair(history, tabName))
+                    navigationActions.navigateToTextRepeaterScreen.invoke(quickRepliesData)
+                }
+            )
         }
-    }
-}
-
-private fun navigateAhead(
-    targetAppRoute: AppRoutes,
-    navigationActions: NavigationActions
-) {
-    when (targetAppRoute) {
-        AppRoutes.SplashRoute -> {}
-        AppRoutes.HomeRoute -> navigationActions.navigateToHomeScreen.invoke()
-        AppRoutes.TextRepeaterRoute -> navigationActions.navigateToTextRepeaterScreen.invoke()
-        AppRoutes.QuickRepliesRoute -> navigationActions.navigateToQuickRepliesScreen.invoke()
     }
 }

@@ -3,15 +3,16 @@ plugins {
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.devtools.ksp)
     alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.kotlin.parcelize.dep)
 }
 
 android {
     namespace = "com.example.textrepeaterapp"
-    compileSdk = 37 /*{
+    compileSdk  {
         version = release(37) {
             minorApiLevel = 1
         }
-    }*/
+    }
 
     defaultConfig {
         applicationId = "com.example.textrepeaterapp"
@@ -72,4 +73,7 @@ dependencies {
 //    ROOM dependency...
     api(libs.room.ktx)
     ksp(libs.room.ksp)
+
+//    GSON dependency...
+    api(libs.gson.dep)
 }

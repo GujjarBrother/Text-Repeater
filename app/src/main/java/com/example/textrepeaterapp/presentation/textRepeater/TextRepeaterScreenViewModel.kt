@@ -1,7 +1,6 @@
 package com.example.textrepeaterapp.presentation.textRepeater
 
 import androidx.lifecycle.ViewModel
-import androidx.lifecycle.viewModelScope
 import com.example.textrepeaterapp.R
 import com.example.textrepeaterapp.core.utils.righteousRegular
 import com.example.textrepeaterapp.core.utils.robotoMedium
@@ -13,10 +12,10 @@ import com.example.textrepeaterapp.domain.models.SelectStyle
 import com.example.textrepeaterapp.domain.models.TextRepeater
 import com.example.textrepeaterapp.domain.useCases.TextRepeaterUseCase
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.withContext
 
 data class TextRepeaterScreenState(
     val repeatableText: String? = null,
@@ -165,7 +164,7 @@ class TextRepeaterScreenViewModel(
         else -> ""
     }
 
-    suspend fun saveText(): Boolean {
+    suspend fun saveText(): Long {
         val textRepeater = TextRepeater(
             repeatedText = _state.value.repeatableText ?: "",
             repeatCount = _state.value.repeatCount?.toIntOrNull() ?: 1,
@@ -180,9 +179,12 @@ class TextRepeaterScreenViewModel(
                 else -> 0
             }
         )
-        return viewModelScope.async(Dispatchers.IO) {
+        return withContext(Dispatchers.IO) {
+            textRepeaterUseCase.saveText(textRepeater = textRepeater)
+        }
+        /*return viewModelScope.async(Dispatchers.IO) {
             val savedRowID = textRepeaterUseCase.saveText(textRepeater = textRepeater)
-            savedRowID >= 0
-        }.await()
+            savedRowID
+        }.await()*/
     }
 }

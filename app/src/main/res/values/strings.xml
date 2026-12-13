@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Text Repeater App</string>
+    <string name="app_name" translatable="false">Text Repeater App</string>
     <string name="text_repeater_text">Text Repeater</string>
     <string name="quickly_repeat_any_text_many_times_text">Quickly repeat any text many times.</string>
     <string name="home_screen_text_repeater_description_text">Type text once and repeat it as\nmany times as you want.</string>
@@ -44,4 +44,99 @@
     <string name="share_toast_text">There is no app/activity available to handle this action</string>
     <string name="saved_successfully_text">Saved Successfully!</string>
     <string name="not_saved_successfully_text">Not Saved Successfully!</string>
+    <string name="already_saved_text">Already Saved!</string>
+    <string name="love_text">Love</string>
+    <string name="funny_text">Funny</string>
+    <string name="good_morning_text">Good Morning</string>
+    <string name="good_night_text">Good Night</string>
+    <string name="motivation_text">Motivation</string>
+    <string name="friendship_text">Friendship</string>
+    <string name="sorry_text">Sorry</string>
+    <string name="thank_you_text">Thank You</string>
+    <string name="birthday_text">Birthday</string>
+    <string name="islamic_text">Islamic</string>
+    <string name="daily_text">Daily</string>
+    <string name="i_love_you_text">I Love You ❤️</string>
+    <string name="miss_you_so_much_text">Miss You So Much 😘</string>
+    <string name="you_mean_everything_to_me_text">You Mean Everything To Me 💖</string>
+    <string name="thinking_about_you_text">Thinking About You 💭❤️</string>
+    <string name="forever_yours_text">Forever Yours 💕</string>
+    <string name="i_am_not_lazy_i_am_on_energy_saving_mode_text">I\'m Not Lazy 😴 I\'m On Energy Saving Mode 🔋</string>
+    <string name="i_was_going_to_be_productive_today_then_netflix_happened_text">I Was Going To Be Productive Today… Then Netflix Happened 📺</string>
+    <string name="my_brain_has_too_many_tabs_open_text">My Brain Has Too Many Tabs Open 🤯</string>
+    <string name="i_need_a_six_month_vacation_twice_a_year_text">I Need A Six-Month Vacation Twice A Year 🏝️</string>
+    <string name="i_am_not_short_i_am_just_concentrated_awesome_text">I\'m Not Short 😑 I\'m Just Concentrated Awesome</string>
+    <string name="if_sleeping_was_a_job_i_d_be_a_billionaire_text">If Sleeping Was A Job I\'d Be A Billionaire 😴💰</string>
+    <string name="i_am_not_ignoring_you_i_am_just_busy_doing_nothing_text">I\'m Not Ignoring You 😅 I\'m Just Busy Doing Nothing</string>
+    <string name="my_phone_battery_lasts_longer_than_my_motivation_text">My Phone Battery Lasts Longer Than My Motivation 🔋😂</string>
+    <string name="i_am_99_percent_sure_i_am_awesome_text">I\'m 99\% Sure I\'m Awesome 😎</string>
+    <string name="life_is_short_smile_while_you_still_have_teeth_text">Life Is Short… Smile While You Still Have Teeth 😁</string>
+    <string name="good_morning_quick_reply_text">Good Morning ☀️</string>
+    <string name="rise_and_shine_text">Rise And Shine 🌞</string>
+    <string name="have_a_beautiful_day_text">Have A Beautiful Day 😊</string>
+    <string name="morning_sunshine_text">Morning Sunshine 🌅</string>
+    <string name="start_your_day_with_smile_text">Start Your Day With Smile 😄</string>
+    <string name="good_night_quick_reply_text">Good Night 🌙</string>
+    <string name="sweet_dreams_text">Sweet Dreams 😴</string>
+    <string name="sleep_well_text">Sleep Well 🌜</string>
+    <string name="night_night_text">Night Night 🌌</string>
+    <string name="dream_big_tonight_text">Dream Big Tonight ✨</string>
+    <string name="never_give_up_text">Never Give Up 💪</string>
+    <string name="stay_strong_text">Stay Strong 🔥</string>
+    <string name="believe_in_yourself_text">Believe In Yourself 🌟</string>
+    <string name="keep_going_text">Keep Going 🚀</string>
+    <string name="you_can_do_it_text">You Can Do It 💯</string>
+    <string name="best_friends_forever_text">Best Friends Forever 🤝</string>
+    <string name="lucky_to_have_you_as_friend_text">Lucky To Have You As Friend 😊</string>
+    <string name="true_friends_are_precious_text">True Friends Are Precious 💙</string>
+    <string name="friends_for_life_text">Friends For Life 😎</string>
+    <string name="you_are_my_best_buddy_text">You Are My Best Buddy 🤗</string>
+    <string name="i_am_really_sorry_text">I Am Really Sorry 🙏</string>
+    <string name="please_forgive_me_text">Please Forgive Me 😔</string>
+    <string name="my_mistake_sorry_text">My Mistake, Sorry 💔</string>
+    <string name="i_did_not_mean_it_text">I Didn\'t Mean It 😞</string>
+    <string name="thank_you_so_much_text">Thank You So Much 🙏</string>
+    <string name="really_appreciate_it_text">Really Appreciate It 😊</string>
+    <string name="thanks_a_lot_text">Thanks A Lot 💙</string>
+    <string name="grateful_for_your_help_text">Grateful For Your Help 🤝</string>
+    <string name="happy_birthday_text">Happy Birthday 🎂🎉</string>
+    <string name="many_happy_returns_text">Many Happy Returns 🎁</string>
+    <string name="have_an_amazing_birthday_text">Have An Amazing Birthday 🎈</string>
+    <string name="wish_you_long_life_text">Wish You Long Life 🎊</string>
+    <string name="jumma_mubarak_text">Jumma Mubarak 🤲</string>
+    <string name="ALLAH_bless_you_text">ALLAH Bless You 🌙</string>
+    <string name="MASHALLAH_text">MASHALLAH ❤️</string>
+    <string name="alhamdulillah_text">Alhamdulillah 🤍</string>
+    <string name="how_are_you_text">How Are You? 😊</string>
+    <string name="what_are_you_doing_text">What Are You Doing? 🤔</string>
+    <string name="lets_talk_text">Let\'s Talk 😄</string>
+    <string name="long_time_no_see_text">Long Time No See 👋</string>
+    <string name="all_good_on_your_side_text">All Good On Your Side? 👍</string>
+    <string name="just_checking_in_text">Just Checking In 😊</string>
+    <string name="busy_or_free_text">Busy Or Free? 🤨</string>
+    <string name="hope_you_are_doing_well_text">Hope You\'re Doing Well 🙂</string>
+    <string name="hi_jaan_text">Hi jaan 🙂</string>
+    <string name="x100_repeat_count_text" translatable="false">x100</string>
+    <string name="x120_repeat_count_text" translatable="false">x120</string>
+    <string name="x150_repeat_count_text" translatable="false">x150</string>
+    <string name="x180_repeat_count_text" translatable="false">x180</string>
+    <string name="x300_repeat_count_text" translatable="false">x300</string>
+    <string name="x310_repeat_count_text" translatable="false">x310</string>
+    <string name="x320_repeat_count_text" translatable="false">x320</string>
+    <string name="x330_repeat_count_text" translatable="false">x330</string>
+    <string name="x340_repeat_count_text" translatable="false">x340</string>
+    <string name="x350_repeat_count_text" translatable="false">x350</string>
+    <string name="x360_repeat_count_text" translatable="false">x360</string>
+    <string name="x370_repeat_count_text" translatable="false">x370</string>
+    <string name="x380_repeat_count_text" translatable="false">x380</string>
+    <string name="x390_repeat_count_text" translatable="false">x390</string>
+    <string name="x130_repeat_count_text" translatable="false">x130</string>
+    <string name="x140_repeat_count_text" translatable="false">x140</string>
+    <string name="x110_repeat_count_text" translatable="false">x110</string>
+    <string name="x160_repeat_count_text" translatable="false">x160</string>
+    <string name="x170_repeat_count_text" translatable="false">x170</string>
+    <string name="x200_repeat_count_text" translatable="false">x200</string>
+    <string name="x210_repeat_count_text" translatable="false">x210</string>
+    <string name="x220_repeat_count_text" translatable="false">x220</string>
+    <string name="x230_repeat_count_text" translatable="false">x230</string>
 </resources>

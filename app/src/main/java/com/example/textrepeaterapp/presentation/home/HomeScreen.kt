@@ -87,7 +87,7 @@ import org.koin.compose.viewmodel.koinViewModel
 @Composable
 fun HomeScreen(
     homeScreenViewModel: HomeScreenViewModel = koinViewModel(),
-    textRepeaterCallback: (() -> Unit)? = null,
+    textRepeaterCallback: ((String?) -> Unit)? = null,
     quickRepliesCallback: (() -> Unit)? = null
 ) {
     val state = homeScreenViewModel.state.collectAsState().value
@@ -303,7 +303,7 @@ fun HomeScreen(
                                         shape = CircleShape,
                                         colors = ButtonDefaults.buttonColors(containerColor = Color000000),
                                         onClick = {
-                                            textRepeaterCallback?.invoke()
+                                            textRepeaterCallback?.invoke(null)
                                         }
                                     ) {
                                         Text(

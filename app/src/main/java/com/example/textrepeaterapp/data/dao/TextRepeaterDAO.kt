@@ -8,6 +8,6 @@ import com.example.textrepeaterapp.domain.models.TextRepeater
 @Dao
 interface TextRepeaterDAO {
 
-    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
     suspend fun saveText(textRepeater: TextRepeater): Long
 }
