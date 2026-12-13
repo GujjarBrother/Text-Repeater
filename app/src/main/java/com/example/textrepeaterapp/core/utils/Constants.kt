@@ -222,7 +222,7 @@ fun CustomSwitch(
         label = ""
     )
     val trackColor by animateColorAsState(
-        targetValue = if (isChecked) Color81C784 else  ColorE5E5EA,
+        targetValue = if (isChecked) Color81C784 else ColorE5E5EA,
         label = ""
     )
     Box(
